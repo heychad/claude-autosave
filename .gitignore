@@ -1,0 +1,7 @@
+# Override global ~/.gitignore which excludes .claude/
+!.claude/
+.claude/research/
+.claude/plans/
+.claude/AUTOSAVE.md
+.claude/PROGRESS.md
+.claude/SESSION_BRIEFING.md
