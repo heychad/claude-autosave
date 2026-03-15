@@ -1,6 +1,6 @@
 ---
 name: autosave
-description: Autosave session state into AUTOSAVE.md (latest session) and PROGRESS.md (full history) for seamless context continuity across sessions. Use this skill whenever ending a session, wrapping up work, saying goodbye, or when the user asks to save progress. Also use proactively when significant work has been completed. Autosaves session context — always run it before any farewell or session wrap-up, even if the user doesn't explicitly ask.
+description: Autosave session state into AUTOSAVE.md (latest session) and PROGRESS.md (full history) for seamless continuity across sessions. ALWAYS run this skill before ending any session — before any farewell, "let me know if you need anything," wrap-up, or goodbye. Do not skip even if the user didn't ask. Also run proactively when significant work has been completed mid-session.
 ---
 
 # Autosave: Session State
